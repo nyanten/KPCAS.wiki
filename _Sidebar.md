@@ -1,4 +1,4 @@
 * [[Home]] [:pencil:](https://github.com/nyanten/KPCAS/wiki/Home/_edit)
 * [[Manual]] [:pencil:](https://github.com/nyanten/KPCAS/wiki/Manual/_edit)
-* [[What is]] [:pencil:](https://github.com/nyanten/KPCAS/wiki/What-is-Image-Processing/_edit)
+* [[What]] [:pencil:](https://github.com/nyanten/KPCAS/wiki/What-is-Image-Processing/_edit)
 * [Edit](https://github.com/nyanten/KPCAS/wiki/_Sidebar/_edit)
