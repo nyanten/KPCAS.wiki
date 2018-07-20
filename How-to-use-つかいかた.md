@@ -1,5 +1,3 @@
-Welcome to the KPCAS wiki!
-
 # 実行方法
 ターミナルウィンドウを開き、`python3 KPCAS_beta.py` を入力して実行する。  
 実行後はメインウィンドウが開き、アプリを操作できるようになる。  
