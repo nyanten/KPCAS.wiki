@@ -31,11 +31,11 @@
 赤・緑・青、それぞれ単色に表現します。  
 赤単色ならば、ほかの色の値が0となります。  
 
-~赤短~赤単
+~赤短~赤単  
 ![red](./images/red.jpg)
 
-緑
+緑  
 ![green](./images/green.jpg)
 
-青
+青  
 ![blue](./images/blue.jpg)
