@@ -56,3 +56,21 @@
 
 赤と青  
 ![rtob](./images/rtob.jpg)
+
+***
+
+### HSV色空間(いろいろシフト)
+RGB表現をHSV表現へと変換します。  
+色相(Hue)、彩度(Saturation)、明度(Value)で成り立ちます。  
+以下、実行例。  
+
+HSV変換(色相シフト)  
+![hsv](./images/hsv.jpg)
+
+***
+
+### 明暗変化
+画像を明るくしたり、暗くしたりします。  
+それぞれ1.5倍、0.5倍ずつ明暗が変化します。  
+
+![b](./images/bright.jpg) ![d](./images/dark.jpg)
