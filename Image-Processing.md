@@ -183,7 +183,7 @@ solarize: Weblio 英和辞典/和英辞典
 
 以下は「ごま塩ノイズ」を適用後に出力した結果です。  
 ![sa](./images/salt.jpg)  
-↓
+↓  
 ![medi](./images/median.jpg)
 
 ***
