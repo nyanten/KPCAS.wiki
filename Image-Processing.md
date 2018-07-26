@@ -147,7 +147,7 @@ solarize: Weblio 英和辞典/和英辞典
 ### 回転
 画像を反時計回りに90度回転させます。  
 アフィン変換ともいいます。線形変換を行っているのでうまく説明できませんが、  
-[こちら](http://www.zellij.hatenablog.com/entry/20120523/p1)が参考になると思います。
+[こちら](http://zellij.hatenablog.com/entry/20120523/p1)が参考になると思います。
 
 ***
 
