@@ -199,6 +199,7 @@ solarize: Weblio 英和辞典/和英辞典
 ***
 
 ### DoG
+Difference of Gaussian の略称で、名の通りσの値が異なるガウシアンフィルタの差分を. 
 
 
 ***
