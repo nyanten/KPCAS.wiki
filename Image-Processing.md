@@ -2,7 +2,7 @@
 命令の中身、使用用途などを書いていきます。  
 前提として、ディジタル画像の原理をおさえておきます。  
 
-[ディジタル画像は小さな格子状の粒(画素)で表現されています。](https://github.com/nyanten/KPCAS/wiki/What-is-Image-Processing)  
+[ディジタル画像は小さな格子状の粒(画素)で表現されています。](https://github.com/nyanten/KPCAS/wiki/What-is-Image-Processing#ディジタル画像の表現方法)  
 ここに色のデータがぶちこまれてるわけなんですが...  
 
 カラー画像の画素は、赤・緑・青の三色（赤, 緑, 青）で表現されます。  
