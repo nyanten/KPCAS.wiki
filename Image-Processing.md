@@ -255,7 +255,21 @@ Difference of Gaussian の略称です。
 ***
 
 ### フーリエ変換
-空間フィルタリングについて暗黙的に説明してきましたが、
+実は画像って**様々な縞模様**の組み合わせでも表現されます。  
+縞模様は波として捉えられます。  
+さらに、複雑な波も**単純な三角関数**の加算で表現されます。    
+
+画像の持つ周波数特性を調べたりするのに用いられます。  
+
+フーリエ変換を実行すると、画像データの周波数分布を確認できます。  
+
+以下は実行例です。  
+![fft](./images/fft.jpg)  
+
+![わかりやすい例](https://upload.wikimedia.org/wikipedia/commons/7/72/Fourier_transform_time_and_frequency_domains_%28small%29.gif)  
+
+[参考](https://www.slideshare.net/ginrou799/ss-46355460)
+
 
 ***
 
