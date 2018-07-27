@@ -47,11 +47,11 @@
 
 ### 色交換
 各色を入れ替えます。  
-以下、実行例。  
+本来、赤である部分が青になったりすると画像に変化が現れます。
 
 ***
 
-### HSV色空間(いろいろシフト)
+### HSV色空間変換
 RGB表現をHSV表現へと変換します。  
 色相(Hue)、彩度(Saturation)、明度(Value)で成り立ちます。  
 
@@ -268,7 +268,7 @@ Difference of Gaussian の略称です。
 
 ![わかりやすい例](https://upload.wikimedia.org/wikipedia/commons/7/72/Fourier_transform_time_and_frequency_domains_%28small%29.gif)  
 
-[参考](https://www.slideshare.net/ginrou799/ss-46355460)
+[こちら](https://www.slideshare.net/ginrou799/ss-46355460)が非常にわかりやすい説明となっています。
 
 
 ***
